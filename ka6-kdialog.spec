@@ -1,19 +1,19 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.13.0
 %define		qtver		6.8
 %define		kaname		kdialog
 Summary:	Display dialog boxes from shell scripts
 Summary(pl.UTF-8):	Pokazuj okienka dialogowe w skryptach powłoki
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	6edf517a305021337957ebd06f29d931
+# Source0-md5:	de5c337e1b48a17c8c1cc122833a766b
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel
